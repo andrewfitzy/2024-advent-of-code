@@ -1,5 +1,7 @@
 # 2024-advent-of-code
 
+
+
 ![Build status](https://github.com/andrewfitzy/2024-advent-of-code/actions/workflows/build-and-test-project.yml/badge.svg)
 
 Each day, [advent of code](https://adventofcode.com/2024) presents a challenge for those of brave heart to complete.
